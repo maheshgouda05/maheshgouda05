@@ -11,15 +11,15 @@
 </p>
 
 <p align="center">
-  <img src="assets/dynamic-header.gif" alt="Dynamic Header Image based on time of day" width="75%"/>
+  <img src="https://github.com/maheshgouda05/maheshgouda05/blob/main/assets/dynamic-header.gif?raw=true" alt="Dynamic Header Image based on time of day" width="75%"/>
 </p>
 
 <div align="center">
   
-  [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF6B6B?style=for-the-badge&logoColor=white&labelColor=000)](https://mahesh-protfolio-three.vercel.app)
+  [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF6B6B?style=for-the-badge&logoColor=white&labelColor=000)](https://github.com/maheshgouda05?tab=repositories)
   [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000)](https://www.linkedin.com/in/mahesh-gouda-3745a0323/)
   [![Email](https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:maheshbasarakod05@gmail.com)
-  [![Resume](https://img.shields.io/badge/📄_Resume-4285F4?style=for-the-badge&logoColor=white&labelColor=000)](mailto:maheshbasarakod05@gmail.com?subject=Resume%20Request)
+  [![Resume](https://img.shields.io/badge/📄_Resume-4285F4?style=for-the-badge&logoColor=white&labelColor=000)](#)
   
 </div>
 
@@ -80,7 +80,7 @@ hobbies: ["Problem Solving", "Technology", "Innovation"]
 ### 🌐 **Web Development**
 
 
-<img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="100">
+<img SRC="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="100">
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -109,7 +109,7 @@ hobbies: ["Problem Solving", "Technology", "Innovation"]
 <tr>
 <td width="50%">
 
-<img src="assets/stats/github-stats.svg" alt="Mahesh's GitHub Stats">
+<img src="https://github-readme-stats.vercel.app/api?username=maheshgouda05&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=C9D1D9&border_radius=15" alt="Mahesh's GitHub Stats">
 
 </td>
 <td width="50%">
@@ -122,7 +122,7 @@ hobbies: ["Problem Solving", "Technology", "Innovation"]
 </div>
 
 <div align="center">
-<img src="assets/stats/top-languages.svg" alt="Mahesh's Top Languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshgouda05&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&border_radius=15&langs_count=12" alt="Mahesh's Top Languages">
 </div>
 
 ##  ***Development Breakdown***
@@ -141,19 +141,19 @@ Editors:
 VS Code      Software Development
 Jupyter      Data Science & ML
 
-Coding-time tracking: not connected
+Coding-time percentages: not connected
 ```
 
 <!--END_SECTION:waka-->
 
 <p align="center">
-  <img src="assets/stats/activity-graph.svg" alt="Mahesh's GitHub Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=maheshgouda05&custom_title= %20My%20Contribution%20Graph%20&bg_color=0D1117&color=F85D7F&line=F8D866&point=FFFFFF&area_color=F85D7F30&title_color=F85D7F&area=true&hide_border=true&radius=16" alt="Mahesh's GitHub Activity Graph"/>
 </p>
 
 ##  ***GitHub Trophies***
 
 <div align="center">
-  <img src="assets/stats/trophies.svg" alt="Mahesh's GitHub Trophies">
+  <img src="https://github-profile-trophy.vercel.app/?username=maheshgouda05&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" alt="Mahesh's GitHub Trophies">
 </div>
 
 ## 🐍 ***Contribution Eater***
@@ -164,6 +164,7 @@ Coding-time tracking: not connected
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maheshgouda05/maheshgouda05/output/pacman-contribution-graph.svg">
 </picture>
 
+###
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
