@@ -4,6 +4,16 @@ on:
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/day.gif'
+      - 'assets/night.jpg'
+      - '.github/workflows/update_banner.yml'
+
+concurrency:
+  group: profile-assets-main
+  cancel-in-progress: false
 
 jobs:
   update-banner:
@@ -14,6 +24,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       # New Step: Install ImageMagick, a powerful image processing tool.
       - name: Install ImageMagick
